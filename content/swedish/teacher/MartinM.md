@@ -1,6 +1,6 @@
 ---
 weight: 80
-title: "Miran Zuljevic"
+title: "Martin Martinez"
 draft: false
 # page title background image
 bg_image: "images/backgrounds/LEL_top.jpg"
@@ -12,15 +12,15 @@ image: "images/personal/vit.jpg"
 course: "religion/historia"
 category: "Lärare"
 # biography
-bio: "Ansvarar för schemaläggning och IT frågor."
+bio: ""
 # interest
-interest: ["Måndag - fredag","Kontor i sal B40/404"]
+interest: ["Måndag - torsdag","Kontor i sal B40/404"]
 # contact info
 contact:
   # contact item loop
-  - name : "miran.zuljevic@lel.nu"
+  - name : "martin.martinez@lel.nu"
     icon : "ti-email" # icon pack : https://themify.me/themify-icons
-    link : "mailto:miran.zuljevic@lel.nu"
+    link : "mailto:martin.martinez@lel.nu"
 
   # contact item loop
   - name : "046-378 13 00"

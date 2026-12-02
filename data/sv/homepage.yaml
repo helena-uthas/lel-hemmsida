@@ -32,7 +32,7 @@ slider:
         label : "TEST"
         link : "contact/"
  # slider item loop
-    - title : "Nästa event: Förklädd gud" 
+    - title : "Nästa event: Ljuskonsert" 
       content : "LEL erbjuder fantastiska musikupplevelser!"
       animation_in : "left"
       animation_out : "right"
@@ -40,7 +40,7 @@ slider:
       button1:
         enable : true
         label : "BILJETTER"
-        link : "https://secure.tickster.com/yghwm3tr4xp2309"
+        link : "https://secure.tickster.com/yfkjk71utk95lgt"
       button2:
         enable : false
         label : "TEST"
