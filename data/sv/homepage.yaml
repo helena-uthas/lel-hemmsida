@@ -148,7 +148,7 @@ funfacts:
   funfact_item:
     # funfact item loop
     - name : "LÄRARE"
-      count : "25"
+      count : "39"
 
     # funfact item loop
     - name : "ANTAL KONSERTER/ÅR"
@@ -156,11 +156,11 @@ funfacts:
 
     # funfact item loop
     - name : "ELEVER JUST NU"
-      count : "180"
+      count : "223"
 
     # funfact item loop
     - name : "TAGIT STUDENTEN PÅ LEL"
-      count : "1100"
+      count : "1437"
 
 # funfact is for about page
 
