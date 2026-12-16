@@ -1,7 +1,7 @@
 ---
 title: "Vårkonsert"
 # Schedule page publish date
-publishDate: "2025-01-05T00:00:00Z"
+publishDate: "2026-01-03T00:00:00Z"
 # event date
 date: "2027-04-16T18:00:17"
 # post save as draft

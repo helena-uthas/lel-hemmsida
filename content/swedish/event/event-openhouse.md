@@ -1,9 +1,9 @@
 ---
 title: "Öppet Hus"
 # Schedule page publish date
-publishDate: "2025-01-02T00:00:00Z"
+publishDate: "2026-01-01T00:00:00Z"
 # event date
-date: "2026-11-10T18:00:17"
+date: "2027-01-19T18:00:17"
 # post save as draft
 draft: false
 # page title background image
@@ -13,7 +13,7 @@ description : ""
 # Event image
 image: "images/events/event_openhouse.jpg"
 # location
-location: "Bredgatan 13, Lund"
+location: "Bredgatan 5 och Bredgatan 13, Lund"
 # entry fee
 fee: "Gratis"
 # apply url

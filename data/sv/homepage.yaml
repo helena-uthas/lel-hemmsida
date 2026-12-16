@@ -32,13 +32,14 @@ slider:
         label : "TEST"
         link : "contact/"
  # slider item loop
-    - title : "Nästa event: Ljuskonsert" 
-      content : "LEL erbjuder fantastiska musikupplevelser!"
+    - title : "Nästa event: LELs öppna hus" 
+      #content : "LEL erbjuder fantastiska musikupplevelser!"
+      content : "Kom och träffa oss, upptäck vår skola och få en känsla för livet på LEL!"
       animation_in : "left"
       animation_out : "right"
       # available animation : left, right, up, down
       button1:
-        enable : true
+        enable : false
         label : "BILJETTER"
         link : "https://secure.tickster.com/yfkjk71utk95lgt"
       button2:

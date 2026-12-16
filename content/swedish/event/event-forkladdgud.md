@@ -1,9 +1,9 @@
 ---
 title: "Förklädd Gud"
 # Schedule page publish date
-publishDate: "2025-01-01T00:00:00Z"
+publishDate: "2026-01-05T00:00:00Z"
 # event date
-date: "2026-10-23T17:30:17"
+date: "2027-10-29T17:30:17"
 # post save as draft
 draft: false
 # page title background image
