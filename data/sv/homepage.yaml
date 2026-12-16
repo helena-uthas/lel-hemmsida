@@ -42,6 +42,9 @@ slider:
         enable : false
         label : "BILJETTER"
         link : "https://secure.tickster.com/yfkjk71utk95lgt"
+        enable : true
+        label : "LÄS MER"
+        link : "event/event-openhouse/"
       button2:
         enable : false
         label : "TEST"
