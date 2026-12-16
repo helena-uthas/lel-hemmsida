@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $date := .Date | time.Format ":date_long" }}
+{{ $date := (default .Date .Params.eventdate) | time.Format ":date_long" }}
 {{ $dateParts := split $date " " }}
 {{ $day := index $dateParts 0 }}
 {{ $year := index $dateParts 2 }}

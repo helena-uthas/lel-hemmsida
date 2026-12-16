@@ -1,21 +1,23 @@
 ---
-title: Öppet hus 2027
-date: 2027-01-19T15:27:17+06:00
-draft: false
+title: "Öppet hus"
+date: 2026-12-01T08:00:00+01:00
+eventDate: "2027-01-19"
+draft: false # false = publiceras från angivet datum. true = sparas som opublicerat utkast.
+type: "notice"
+
 # page title background image
 bg_image: "images/backgrounds/LEL_top.jpg"
-# meta description
-description : "Öppet hus - VT 2027 "
-# notice download link
-download_link : "#"
-# type
-type: "notice"
----
 
+# meta description
+description: "Välkommen på öppet hus på LEL den 19 januari 2027 kl. 18.00."
+
+# notice download link
+download_link: "#"
+---
 
 <br><br>
 
-### Välkomna på öppet hus den 19 januari!
+### Välkomna på öppet hus den 19 januari 2027!
 
 **Kvällens program:**<br>
 - **18.00** Dörrarna öppnas

@@ -39,9 +39,9 @@ slider:
       animation_out : "right"
       # available animation : left, right, up, down
       button1:
-        enable : false
-        label : "BILJETTER"
-        link : "https://secure.tickster.com/yfkjk71utk95lgt"
+        #enable : false
+        #label : "BILJETTER"
+        #link : "https://secure.tickster.com/yfkjk71utk95lgt"
         enable : true
         label : "LÄS MER"
         link : "event/event-openhouse/"
